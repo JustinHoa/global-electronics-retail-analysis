@@ -29,6 +29,8 @@ Analysis of five years of sales from a multinational electronics retailer, using
 | Medium | Bundle monitors and projectors with desktops | Gross margin on desktop orders |
 | Medium | Review store performance in Australia and the Netherlands | Revenue per square meter |
 
+For the full analysis, see the [nine-page report (PDF, in Vietnamese)](Bao%20cao%20phan%20tich%20Global%20Electronics%20Retailer.pdf).
+
 ## Dashboard
 
 The report has four pages. Open [dashboard.pbix](visualization/dashboard.pbix) in Power BI Desktop, or view the [PDF version](visualization/dashboard.pdf).
